@@ -15,7 +15,7 @@ Python · Java · C · SQL · MySQL · HTML · CSS · Git
 
 ## Contact
 - LinkedIn: www.linkedin.com/in/akhil-abbireddy-020069432
-- Email: akhilabbireddy7@gmail.com
+
 
 <!--
 **akhilabbireddy/akhilabbireddy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
